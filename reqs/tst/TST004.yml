@@ -1,0 +1,11 @@
+active: true
+derived: false
+header: ''
+level: 1.4
+links:
+- REQ004: vO1ao9AcvbOnI2HQSXASKgydbi_f4cHPngmF2Yn48tk=
+normative: true
+ref: ''
+reviewed: QB5LiegKPig5Nh0mF38BNrHizTDthkZYof79A7uDxbA=
+text: |
+  Ввести 123, стереть последнюю цифру. На экране 12

@@ -1,0 +1,6 @@
+settings:
+  digits: 3
+  prefix: REQ
+  sep: ''
+  itemformat: yaml
+  parent: GOAL

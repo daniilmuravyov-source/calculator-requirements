@@ -1,0 +1,11 @@
+active: true
+derived: false
+header: ''
+level: 1.5
+links:
+- REQ005: nh80MmnesPmAPCp3syowHUwUtNq0mSqChYcZcT_aPCk=
+normative: true
+ref: ''
+reviewed: pSigeR5zCCHE5yzZ6m2rFRTsdYKvB4iCq4BW1J4qKck=
+text: |
+  Ввести 5 + 3, сбросить все. На экране 0, следующее вычисление начинается с нуля

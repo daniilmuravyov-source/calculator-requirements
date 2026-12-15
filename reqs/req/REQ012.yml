@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: |
+  Точность и вывод
+level: 3.1
+links:
+- GOAL001: 3zwlWmjlHxxpZ-CDX4uRNhCoTgkmrf95BLqTwlaaEJA=
+normative: true
+ref: ''
+reviewed: OSzd1bwYcGHF-A7CFmQaWquY5XvCBKXqpRWg2jt_nE0=
+text: |
+  На экране помещается до 12 цифр

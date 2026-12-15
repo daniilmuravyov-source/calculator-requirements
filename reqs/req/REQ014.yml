@@ -1,0 +1,11 @@
+active: true
+derived: false
+header: ''
+level: 3.3
+links:
+- GOAL001: 3zwlWmjlHxxpZ-CDX4uRNhCoTgkmrf95BLqTwlaaEJA=
+normative: true
+ref: ''
+reviewed: 43pP0xj3KO1qfA2JaO798BMhJE8hNRjacp0MPz29iJI=
+text: |
+  Дробные числа считаются точно, без ошибок округления компьютерной арифметики

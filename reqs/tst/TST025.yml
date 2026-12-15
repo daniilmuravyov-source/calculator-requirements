@@ -1,0 +1,11 @@
+active: true
+derived: false
+header: ''
+level: 6.4
+links:
+- REQ025: ZIxUyulEvt7Dac5Xk8ktF4urd7sfICpt_nsLcTor2bA=
+normative: true
+ref: ''
+reviewed: M2j3blZbucilsq5NaSUwU5JvXhVb-cu4wzeWHvKETeE=
+text: |
+  Корень из отрицательного числа дает «Ошибка», а не мнимое число

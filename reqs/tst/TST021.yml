@@ -1,0 +1,11 @@
+active: true
+derived: false
+header: ''
+level: 5.4
+links:
+- REQ021: CgZKMkO9Fk_obYwiPV5ek7ig0jmMLz5DuISaTF76FIA=
+normative: true
+ref: ''
+reviewed: u9a0ZS_j8AEaM36wmINaHGNTg9mRIK4tWrHAhqhh-po=
+text: |
+  Очистить историю. Список пуст, после перезапуска тоже пуст

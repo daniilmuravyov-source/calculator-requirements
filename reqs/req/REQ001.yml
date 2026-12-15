@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: |
+  Ввод
+level: 1.1
+links:
+- GOAL001: 3zwlWmjlHxxpZ-CDX4uRNhCoTgkmrf95BLqTwlaaEJA=
+normative: true
+ref: ''
+reviewed: 0MD-AV0JSpuzH4ZmYIhl2sFGLPMpJ7Xyx5y-guuCt5Y=
+text: |
+  Человек вводит вычисление по шагам: число, действие, следующее число и так далее
